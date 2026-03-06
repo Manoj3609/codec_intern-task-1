@@ -1,0 +1,100 @@
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+/* Header */
+
+header{
+padding:60px;
+background:linear-gradient(135deg,#6366f1,#22c55e);
+}
+
+header h1{
+font-size:40px;
+}
+
+header p{
+font-size:20px;
+}
+
+/* Sections */
+
+section{
+padding:50px 20px;
+}
+
+/* Projects */
+
+.project-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+/* Cards */
+
+.card{
+background:#1e293b;
+padding:25px;
+width:250px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Contact Form */
+
+form{
+width:320px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border:none;
+border-radius:6px;
+}
+
+button{
+padding:12px;
+background:#22c55e;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#16a34a;
+}
+
+/* Fade animation */
+
+.fade-in{
+animation:fadeIn 2s;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(-20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
